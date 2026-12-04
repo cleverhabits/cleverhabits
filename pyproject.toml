@@ -1,0 +1,11 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cleverhabits"
+version = "0.0.1"
+description = "Compact open-weights models and bounded test-time compute utilities."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
